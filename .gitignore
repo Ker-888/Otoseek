@@ -1,0 +1,34 @@
+# ---- 构建 / 缓存 ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+*.spec
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+
+# ---- 不随仓库分发的第三方二进制 ----
+# VLC 的 DLL / 插件属于 VideoLAN，随仓库或发布包分发会触发 LGPL / GPL 的
+# 随附义务；请让使用者自行安装 VLC。程序仍会读取这个目录（可选），
+# 但它只应存在于本机，不应进入版本库。
+vlc_libs/
+*.dll
+*.dylib
+*.so
+
+# ---- 本地生成的运行时数据（正常情况下在 %APPDATA%，此处只是兜底）----
+session.json
+durations.json
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
